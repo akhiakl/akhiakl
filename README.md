@@ -21,7 +21,7 @@ I lead frontend architecture for large commerce platforms: setting technical dir
 <!-- PROJECTS:START -->
 | Project | What it is | |
 |---|---|---|
-| [**svgin**](https://github.com/akhiakl/svgin) | Fetch an SVG from a URL and render it as a real, styleable React element or web component, sanitized by default, works in RSC and the browser. | [Live ↗](https://svgin.vercel.app/)<br>JavaScript |
+| [**svgin**](https://github.com/akhiakl/svgin) | Fetch an SVG from a URL and render it as a real, styleable React element or web component, sanitized by default, works in RSC and the browser. | [Live ↗](https://svgin.vercel.app/)<br>TypeScript |
 | [**drawmytrip**](https://github.com/akhiakl/drawmytrip) | Plan a trip as an interactive route map, with AI route suggestions and shareable links | [Live ↗](https://drawmytrip.click)<br>TypeScript |
 | [**shopify-store-bridge**](https://github.com/akhiakl/shopify-store-bridge) | Shopify embedded app that keeps products in sync across multiple stores | [Live ↗](https://shopify-storebridge.vercel.app)<br>TypeScript |
 | [**poof-log**](https://github.com/akhiakl/poof-log) | Development-only global debug() for Node.js: file:line logs to stdout and a temp log file that deletes itself on exit. | TypeScript |
